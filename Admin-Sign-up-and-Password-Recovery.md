@@ -1,4 +1,28 @@
-# 首次登录
+# Account
+
+```javascript
+password: {
+  is
+}
+```
+
+```javascript
+user account: {
+  "hua-uuid": "<unique user id>",
+  "displayName": "<username>",
+  "passwords": [
+    <>
+    ],
+  "isAdmin": _boolean_
+  
+```
+
+# First Time Sign-up
+
+The first sign-up user will become the admin user of the (NAS) host.
+
+1. User name, password, and email address are required.
+2. The system will create the first user, set it as admin, mark the account as Waiting-For-Activation.
 
 1. 首次登录时要求用户提供用户名和密码；
 2. 系统自动为用户生成一个UUID，作为Host User Account的唯一识别符；该UUID不可更改；
